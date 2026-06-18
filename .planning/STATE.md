@@ -16,7 +16,7 @@ See: .planning/PROJECT.md (updated 2026-06-19)
 
 | Phase | Status | Notes |
 |-------|--------|-------|
-| Phase 1 | Pending | Awaiting discussion/plans |
+| Phase 1 | Planned | Ready for execution |
 | Phase 2 | Not started | Character Analysis & Voices |
 | Phase 3 | Not started | Interactive Features |
 | Phase 4 | Not started | Advanced Formats |
@@ -24,7 +24,7 @@ See: .planning/PROJECT.md (updated 2026-06-19)
 
 ## Active Work
 
-None
+Phase 1 planning complete — ready to execute. Plans in `01-core-book-processing/01-PLAN.md`.
 
 ## Completed
 
@@ -32,6 +32,7 @@ None
 - Domain research completed
 - v1 requirements defined
 - Roadmap created (5 phases)
+- Phase 1 planned (Walking Skeleton mode)
 
 ---
 *State last updated: 2026-06-19*
