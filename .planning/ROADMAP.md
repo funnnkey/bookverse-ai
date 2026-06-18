@@ -15,7 +15,7 @@
 5. System handles books up to 500MB without timeout errors
 
 ### Tasks
-- **PLAN-1**: Set up Next.js frontend with file upload component
+- ~~**PLAN-1**: Set up Next.js frontend with file upload component~~
 - **PLAN-2**: Implement FastAPI backend with Celery for background processing
 - **PLAN-3**: Integrate PyMuPDF/pdfplumber for text extraction
 - **PLAN-4**: Create book processing pipeline (upload → extract → chunk)

@@ -1,0 +1,16 @@
+{
+  "name": "bookverse-ai",
+  "private": true,
+  "scripts": {
+    "dev": "pnpm --filter web dev",
+    "dev:api": "pnpm --filter api dev",
+    "dev:all": "concurrently \"pnpm dev\" \"pnpm dev:api\"",
+    "build": "pnpm --filter web build && pnpm --filter api build",
+    "typecheck": "pnpm --filter web typecheck && pnpm --filter api typecheck",
+    "lint": "pnpm --filter web lint && pnpm --filter api lint",
+    "test": "pnpm --filter web test"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  }
+}
