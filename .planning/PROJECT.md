@@ -1,19 +1,19 @@
-# TaskFlow AI
+# BookVerse AI
 
 ## What This Is
 
-TaskFlow AI is an intelligent, AI-powered task management application designed for individuals, teams, and enterprises. It combines smart AI scheduling, kanban boards, calendar views, and team collaboration into a unified experience that helps users complete more tasks with less planning overhead.
+An AI-powered application that transforms any book into an immersive, character-driven audiobook experience. Users upload PDF, EPUB, DOCX, or TXT files up to 500MB, and the AI extracts chapters, characters, locations, and story elements to create narrated audiobooks with character voices, emotional intelligence, interactive dialogue mode, and multilingual support.
 
 ## Core Value
 
-AI-powered task prioritization and scheduling that reduces planning time by 50% while helping users complete 30% more tasks weekly.
+Transform any book—fiction, non-fiction, educational, historical—into a personalized, interactive audiobook experience that makes reading as immersive as watching a movie through character voices, emotional narration, and AI conversation.
 
 ## Business Context
 
-- **Customer**: Individual professionals, freelancers, students, and small teams seeking streamlined productivity
-- **Revenue model**: Freemium SaaS with premium AI features and team collaboration tiers
-- **Success metric**: 75%+ task completion rate with sub-100ms response time for all operations
-- **Strategy notes**: Focus on individual users first, expand to teams; differentiate via true AI-first design vs Todoist/Asana
+- **Customer:** Students, professionals, and book lovers seeking accessible, engaging ways to consume content
+- **Revenue model:** Freemium SaaS with premium voice packs and advanced features (educational modes, character customization)
+- **Success metric**: 50%+ completion rate for uploaded books; sub-5 minute processing time for average books
+- **Strategy notes:** Focus on narration quality and character consistency; educational market as key differentiator
 
 ## Requirements
 
@@ -23,46 +23,39 @@ AI-powered task prioritization and scheduling that reduces planning time by 50% 
 
 ### Active
 
-- [ ] Core task CRUD operations with title, description, due date, priority, tags, status
-- [ ] Multiple views: List, Kanban board, Calendar, Timeline/Gantt
-- [ ] AI task breakdown from high-level goals
-- [ ] Smart scheduling with optimal time slot assignment
-- [ ] User authentication (email/password) with session management
-- [ ] AI assistant for natural language task creation and daily suggestions
-- [ ] Tags and labels with color coding and filtering
-- [ ] Search and advanced filters across all tasks
+- [ ] Book upload with PDF/EPUB/DOCX/TXT support
+- [ ] Chapter extraction and structure detection
+- [ ] Character extraction with personality profiles
+- [ ] AI voice generation for characters
+- [ ] Chapter-wise narration with emotional expression
+- [ ] Interactive dialogue mode with character voices
+- [ ] Multilingual translation and narration
+- [ ] AI discussion mode with characters
+- [ ] Educational features (summaries, MCQs, flashcards)
 
 ### Out of Scope
 
-- OAuth login — email/password sufficient for v1
-- Mobile apps — web-first approach for initial release
-- Real-time chat — not core to task management value
-- Enterprise compliance (SOC 2) — initial release focuses on core features
+- OCR for scanned PDFs — Phase 2 enhancement
+- Video/visual generation — audio-first approach
+- Real-time collaborative listening — individual experience focus
 
 ## Context
 
-TaskFlow AI targets users frustrated with current task managers being either too simple or too complex. The market includes Todoist, Asana, Trello, and Linear as competitors, with our edge being AI-first design and integrated scheduling.
-
-The tech stack will use:
-- Frontend: Next.js, React, Tailwind CSS
-- Backend: FastAPI (Python) or Node.js
-- AI/ML: GPT-5/Claude for NLP scheduling, scikit-learn for predictive analytics
-- Database: PostgreSQL (primary), Redis (cache), ChromaDB (AI embeddings)
-- Real-time: WebSockets / Supabase Realtime
-- Auth: Clerk / Auth0 / Firebase Auth
+The application targets users who want immersive book experiences—students needing study aids, visually impaired users requiring accessibility, and general audiences seeking engaging alternatives to traditional reading. The tech stack supports document processing, LLM-based analysis, and high-quality TTS.
 
 ## Constraints
 
-- **Tech Stack**: Next.js, React, Tailwind CSS for frontend
-- **Performance**: < 200ms page load, real-time sync < 500ms
-- **Accessibility**: WCAG 2.1 AA compliant
-- **Privacy**: GDPR, CCPA compliant with user data deletable on request
+- **File size**: Maximum 500MB uploads
+- **Languages**: 10+ Indian languages plus major international languages
+- **Processing time**: Target <5 minutes for average book processing
+- **Voice quality**: Professional audiobook quality, not robotic TTS
 
 ## Key Decisions
 
 | Decision | Rationale | Outcome |
 |----------|-----------|---------|
-| Research-first approach | Understand domain patterns before planning | — Pending |
+| Character-first approach | Creates immersive storytelling | — Pending |
+| Multi-modal output | Narration + visuals + interaction | — Pending |
 
 ---
 
